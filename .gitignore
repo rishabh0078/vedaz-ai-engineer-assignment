@@ -1,0 +1,20 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Environment Variables (CRITICAL: Never commit your API keys)
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs / OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Note: We are deliberately NOT ignoring the data/ folder because 
+# the assignment deliverables require the generated JSONL files to be submitted.
