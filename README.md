@@ -9,27 +9,6 @@ This repository contains a Python-based pipeline for generating, validating, and
 * **Quality Tester**: Evaluates AI responses to boundary-pushing questions across safety, warmth, helpfulness, and honesty parameters, outputting a formatted terminal table.
 * **Resilient Infrastructure**: Integrates exponential backoff and rate-limit handling for all LLM API calls.
 
-## Project Structure
-
-```text
-vedaz/
-├── data/
-│   ├── generated_conversations.jsonl
-│   ├── test.jsonl
-│   └── train.jsonl
-├── src/
-│   ├── __init__.py
-│   ├── checker.py
-│   ├── config.py
-│   ├── generator.py
-│   ├── llm.py
-│   └── tester.py
-├── .env.example
-├── .gitignore
-├── requirements.txt
-├── run_checker.py
-├── run_generator.py
-└── run_tester.py
 ```
 
 ## Prerequisites
@@ -59,7 +38,7 @@ vedaz/
 Edit the `.env` file to include your API credentials. The project requires the following variable:
 
 * `GROQ_API_KEY`: Your authentication key for the Groq API.
-* `MODEL_NAME`: The target LLM (defaults to `llama-3.3-70b-versatile`).
+* `MODEL_NAME`: The target LLM (defaults to `llama-3.1-8b-instant`).
 
 ## Running the Project
 
